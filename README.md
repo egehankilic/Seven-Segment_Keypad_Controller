@@ -71,7 +71,7 @@ src/
 Clone the repository:
 
 ```bash
-git clone https://github.com/egehank1/Seven-Segment_Keypad_Controller.git
+git clone https://github.com/egehankilic/Seven-Segment_Keypad_Controller.git
 ```
 
 Open the project in Arduino IDE or your preferred embedded development environment, then upload to the board.
@@ -80,5 +80,5 @@ Open the project in Arduino IDE or your preferred embedded development environme
 
 **Egehan Kılıç**
 
-- GitHub: https://github.com/egehank1
+- GitHub: https://github.com/egehankilic
 - Portfolio: https://egehankilic.com
